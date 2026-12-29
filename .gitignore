@@ -7,3 +7,10 @@ __pycache__/
 .ruff_cache/
 .ipynb_checkpoints/
 .DS_Store
+
+# Downloads e resultados locais dos exemplos de garantia
+o-robo-leu-o-pdf-errado/programas/*.csv
+o-robo-leu-o-pdf-errado/programas/*.pdf
+o-robo-leu-o-pdf-errado/programas/*.jpg
+o-robo-leu-o-pdf-errado/programas/*.json
+o-robo-leu-o-pdf-errado/programas/e5-small/
