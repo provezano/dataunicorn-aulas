@@ -28,8 +28,12 @@ def test_saida_igual_a_da_aula(programa):
 @pytest.mark.parametrize("aula", AULAS, ids=lambda p: p.name)
 def test_notebook_igual_aos_programas(aula):
     celulas = json.loads((aula / "notebook.ipynb").read_text(encoding="utf-8"))["cells"]
-    codigo = ["".join(c["source"]) for c in celulas if c["cell_type"] == "code"]
-    assert codigo == [p.read_text(encoding="utf-8").rstrip("\n") for p in sorted((aula / "codigo").glob("*.py"))]
+    # Um programa longo vira várias células. As linhas em branco entre elas não contam.
+    codigo = [
+        linha for c in celulas if c["cell_type"] == "code" for linha in "".join(c["source"]).splitlines() if linha
+    ]
+    programas = sorted((aula / "codigo").glob("*.py"))
+    assert codigo == [linha for p in programas for linha in p.read_text(encoding="utf-8").splitlines() if linha]
 
 
 @pytest.mark.parametrize("aula", AULAS, ids=lambda p: p.name)

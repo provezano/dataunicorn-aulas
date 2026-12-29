@@ -1,0 +1,2 @@
+Perda média (com reposição): 0.3571
+Perda média (permutação):    0.0508

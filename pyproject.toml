@@ -5,7 +5,7 @@ description = "Código, dados e notebooks das aulas de dataunicorn.com.br"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
-dependencies = []
+dependencies = ["scikit-learn>=1.7"]
 
 [dependency-groups]
 dev = ["pre-commit>=4.0.0", "pytest>=8.4.2", "ruff>=0.14.0"]
@@ -27,7 +27,7 @@ ignore = ["E501"]
 
 [tool.ruff.lint.per-file-ignores]
 # O código das aulas é igual ao da página, que prefere a leitura de quem está começando.
-"*/codigo/*" = ["B033", "B905", "I001", "SIM"]
+"*/codigo/*" = ["B033", "B905", "E401", "E731", "E741", "I001", "SIM"]
 
 [tool.ruff.format]
 exclude = ["*/codigo/*"]

@@ -1,0 +1,2 @@
+Melhor entre 24: (42.2, ('A', 'B', 'C', 'D'))
+Pior entre 24:   (61.4, ('C', 'A', 'D', 'B'))

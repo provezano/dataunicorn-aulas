@@ -6,6 +6,7 @@ Código, dados e notebooks das aulas de [dataunicorn.com.br](https://dataunicorn
 
 | Aula | Pasta | Colab |
 |---|---|---|
+| [Fatorial e Permutações (n!): quando a ordenação muda o resultado em ML, LLMs e Pesquisa Operacional](https://dataunicorn.com.br/matematica/fatorial-e-permutacoes/) | [`fatorial-e-permutacoes`](fatorial-e-permutacoes/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/fatorial-e-permutacoes/notebook.ipynb) |
 | [Conjuntos: como descobrir se o modelo já tinha visto as respostas da prova](https://dataunicorn.com.br/matematica/conjuntos-e-logica/) | [`conjuntos-e-logica`](conjuntos-e-logica/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/conjuntos-e-logica/notebook.ipynb) |
 | [Lógica e demonstrações: como ter certeza sem testar todos os casos](https://dataunicorn.com.br/matematica/logica-e-demonstracoes/) | [`logica-e-demonstracoes`](logica-e-demonstracoes/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/logica-e-demonstracoes/notebook.ipynb) |
 | [Operações com conjuntos: como juntar duas buscas sem repetir resultados](https://dataunicorn.com.br/matematica/operacoes-com-conjuntos/) | [`operacoes-com-conjuntos`](operacoes-com-conjuntos/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/operacoes-com-conjuntos/notebook.ipynb) |
