@@ -1,0 +1,33 @@
+[project]
+name = "dataunicorn-aulas"
+version = "1.0.0"
+description = "Código, dados e notebooks das aulas de dataunicorn.com.br"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = ["pre-commit>=4.0.0", "pytest>=8.4.2", "ruff>=0.14.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["*.ipynb"] # um teste garante que o notebook tem o mesmo código dos programas
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# O código das aulas é igual ao da página, que prefere a leitura de quem está começando.
+"*/codigo/*" = ["B033", "B905", "I001", "SIM"]
+
+[tool.ruff.format]
+exclude = ["*/codigo/*"]

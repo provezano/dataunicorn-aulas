@@ -1,0 +1,3 @@
+16 bairros, 8 bases candidatas
+gulosa: ['Sé', 'Pinheiros', 'Vila Mariana', 'Tatuapé']
+ótimo: 3 bases -> [('Vila Mariana', 'Tatuapé', 'Lapa')]

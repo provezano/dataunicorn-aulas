@@ -1,0 +1,3 @@
+['t1', 't3', 't4']
+precisão = 0.50  recall = 0.75  Jaccard/IoU = 0.43
+True

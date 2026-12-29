@@ -1,0 +1,5 @@
+16
+[(), ('idade',), ('renda',), ('cidade',), ('historico',), ('idade', 'renda')]
+10 features -> 1024 subconjuntos
+20 features -> 1048576 subconjuntos
+30 features -> 1073741824 subconjuntos
