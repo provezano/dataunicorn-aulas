@@ -40,3 +40,16 @@ def test_notebook_igual_aos_programas(aula):
 def test_aula_esta_na_lista(aula):
     assert f"]({aula.name}/)" in (RAIZ / "README.md").read_text(encoding="utf-8")
     assert f"dataunicorn.com.br/matematica/{aula.name}/" in (aula / "README.md").read_text(encoding="utf-8")
+
+
+@pytest.mark.parametrize("nome", ["conjuntos-e-logica", "logica-e-demonstracoes"])
+def test_saidas_salvas_de_cada_celula(nome):
+    pasta = RAIZ / nome
+    celulas = json.loads((pasta / "notebook.ipynb").read_text(encoding="utf-8"))["cells"]
+    exemplo = [c for c in celulas if c["cell_type"] == "code"]
+    arquivos = sorted((pasta / "codigo").glob("*.py"))
+    assert len(exemplo) == len(arquivos) > 0
+    for c, arquivo in zip(exemplo, arquivos, strict=True):
+        assert "".join(c["source"]) == arquivo.read_text(encoding="utf-8")
+        esperado = (pasta / "resultados" / f"{arquivo.stem}.txt").read_text(encoding="utf-8")
+        assert c["outputs"] == [{"name": "stdout", "output_type": "stream", "text": esperado.splitlines(True)}]

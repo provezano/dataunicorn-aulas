@@ -13,8 +13,8 @@ Confira de onde vieram os 26 erros com o texto corrido e o único erro com as co
 | Aula | Pasta | Colab |
 |---|---|---|
 | [Fatorial e Permutações (n!): quando a ordenação muda o resultado em ML, LLMs e Pesquisa Operacional](https://dataunicorn.com.br/matematica/fatorial-e-permutacoes/) | [`fatorial-e-permutacoes`](fatorial-e-permutacoes/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/fatorial-e-permutacoes/notebook.ipynb) |
-| [Conjuntos: como descobrir se o modelo já tinha visto as respostas da prova](https://dataunicorn.com.br/matematica/conjuntos-e-logica/) | [`conjuntos-e-logica`](conjuntos-e-logica/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/conjuntos-e-logica/notebook.ipynb) |
-| [Lógica e demonstrações: como ter certeza sem testar todos os casos](https://dataunicorn.com.br/matematica/logica-e-demonstracoes/) | [`logica-e-demonstracoes`](logica-e-demonstracoes/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/logica-e-demonstracoes/notebook.ipynb) |
+| [A turma inteira tirou 10. O que os conjuntos revelam sobre a prova?](https://dataunicorn.com.br/matematica/conjuntos-e-logica/) | [`conjuntos-e-logica`](conjuntos-e-logica/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/conjuntos-e-logica/notebook.ipynb) |
+| [O código passou nos três testes e deixou um cliente de fora](https://dataunicorn.com.br/matematica/logica-e-demonstracoes/) | [`logica-e-demonstracoes`](logica-e-demonstracoes/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/logica-e-demonstracoes/notebook.ipynb) |
 | [Operações com conjuntos: como juntar duas buscas sem repetir resultados](https://dataunicorn.com.br/matematica/operacoes-com-conjuntos/) | [`operacoes-com-conjuntos`](operacoes-com-conjuntos/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/operacoes-com-conjuntos/notebook.ipynb) |
 | [Combinações e cobertura: quantas bases de ambulância bastam para São Paulo](https://dataunicorn.com.br/matematica/combinacoes-e-cobertura/) | [`combinacoes-e-cobertura`](combinacoes-e-cobertura/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/combinacoes-e-cobertura/notebook.ipynb) |
 | [Partições e validação: como dividir os pacientes sem vazar nada](https://dataunicorn.com.br/matematica/particoes-e-validacao/) | [`particoes-e-validacao`](particoes-e-validacao/) | [abrir](https://colab.research.google.com/github/provezano/dataunicorn-aulas/blob/main/particoes-e-validacao/notebook.ipynb) |
@@ -28,7 +28,7 @@ Confira de onde vieram os 26 erros com o texto corrido e o único erro com as co
 ```bash
 git clone https://github.com/provezano/dataunicorn-aulas
 cd dataunicorn-aulas
-uv run conjuntos-e-logica/codigo/01_data_leakage_entre_treino_e_teste.py
+uv run conjuntos-e-logica/codigo/01_clientes_em_comum.py
 ```
 
 Compare o que apareceu com o arquivo de mesmo nome na pasta `resultados`. A cada mudança, um teste automático roda todos os programas de matemática e confere se a saída é a mesma da aula.
